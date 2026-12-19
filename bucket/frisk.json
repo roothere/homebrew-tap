@@ -1,0 +1,26 @@
+{
+  "version": "0.3.0",
+  "description": "Pre-clone Git quarantine, agent shell hooks, and MCP security gate in Rust",
+  "homepage": "https://roothere.github.io/frisk/",
+  "license": "MIT",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/roothere/frisk/releases/download/v0.3.0/frisk-v0.3.0-x86_64-pc-windows-msvc.zip",
+      "hash": "a8f54de0f7e7ebf9345806f28f1be14f4ee6fa8e18787c67ea6e9f98b4d27c15"
+    }
+  },
+  "bin": "frisk.exe",
+  "checkver": {
+    "github": "https://github.com/roothere/frisk"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/roothere/frisk/releases/download/v$version/frisk-v$version-x86_64-pc-windows-msvc.zip",
+        "hash": {
+          "url": "https://github.com/roothere/frisk/releases/download/v$version/SHA256SUMS.txt"
+        }
+      }
+    }
+  }
+}
